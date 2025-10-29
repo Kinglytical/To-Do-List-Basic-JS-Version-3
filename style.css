@@ -51,10 +51,11 @@ button:hover {
 
 #todo_list {
     margin-top: 20px;
-    width: 600px;
+    width: 400px;
     padding: 0;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     gap: 15px;
 }
 
@@ -63,8 +64,34 @@ button:hover {
     height: 30px;
     font-size: 12px;
     float: right;
+    margin: 0 10px;
 }
 
+@media (max-width: 600px) {
+    #todo_app {
+        margin-top: 20px;
+    }
 
+    input {
+        width: 120px;
+        height: 40px;
+        font-size: 12px;
+    }
 
+    button {
+        width: 80px;
+        height: 40px;
+        font-size: 14px;
+    }
 
+    #todo_list {
+        width: 150px;
+        gap: 10px;
+    }
+
+    #todo_list button {
+        width: 70px;
+        height: 25px;
+        font-size: 10px;
+    }
+}
